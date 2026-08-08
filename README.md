@@ -8,7 +8,7 @@ The project includes automated component testing, user interaction testing, stat
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** YOUR-VERCEL-LINK
+🔗 **Live Website:** https://sprint-11-six.vercel.app/
 
 ---
 
